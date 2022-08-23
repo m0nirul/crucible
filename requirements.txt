@@ -1,0 +1,4 @@
+# Core dependencies for the Crucible CLI application
+typer==0.9.0
+pyyaml==6.0.1
+rich==13.7.0
