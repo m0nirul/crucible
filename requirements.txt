@@ -1,2 +1,1 @@
-# Runtime dependencies for Crucible
-# No specific runtime dependencies required yet for the basic CLI functionality.
+PyYAML>=6.0
